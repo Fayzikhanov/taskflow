@@ -1,0 +1,375 @@
+{
+  "start": {
+    "greeting": "Salom! Men TaskFlow — vazifalarni boshqarish boti.",
+    "what_can_do": "Jamoangiz ishini tashkil qilishda yordam beraman: vazifalar, muddatlar, loyihalar va tahlillar.",
+    "open_app": "📋 TaskFlow'ni ochish",
+    "add_to_group": "Boshlash uchun meni guruhga qo'shing",
+    "task_board": "📊 Vazifalar doskasi",
+    "create_task_cmd": "Vazifa yaratish",
+    "task_list_cmd": "Vazifalar ro'yxati",
+    "joined_workspace": "Siz ish maydoniga qo'shildingiz!",
+    "already_member": "Siz allaqachon bu ish maydonining a'zosisiz.",
+    "invalid_invite": "Taklif havolasi yaroqsiz yoki muddati o'tgan.",
+    "lang_changed": "🌐 Til <b>{lang}</b>ga o'zgartirildi"
+  },
+  "task_assigned": {
+    "title": "📌 Yangi vazifa",
+    "from_user": "Kimdan",
+    "priority": "Muhimlik",
+    "deadline": "Muddat"
+  },
+  "task_completed": {
+    "title": "✅ Vazifa bajarildi",
+    "completed_by": "Bajargan"
+  },
+  "task_changed": {
+    "title": "✏️ Vazifa o'zgartirildi",
+    "changed_by": "O'zgartirgan",
+    "your_task_changed": "Sizning vazifangiz o'zgartirildi",
+    "project_change": "Vazifa boshqa loyihaga ko'chirildi"
+  },
+  "deadline": {
+    "title": "⏰ Muddat yaqinlashmoqda",
+    "assignee": "Mas'ul",
+    "task_done_question": "Vazifa bajarildimi?"
+  },
+  "meeting_reminder": {
+    "in_30min": "🔔 Uchrashuv 30 daqiqadan so'ng",
+    "in_5min": "🔔 Uchrashuv 5 daqiqadan so'ng",
+    "started": "🟢 Uchrashuv boshlandi",
+    "participants": "Ishtirokchilar"
+  },
+  "meeting_status": {
+    "finished": "Uchrashuv tugadi",
+    "was_held": "Uchrashuv bo'ldimi?",
+    "held": "Bo'ldi",
+    "not_held": "Bo'lmadi"
+  },
+  "director_transfer": {
+    "you_are_director": "Siz ish maydoni direktori etib tayinlandingiz",
+    "role_transferred": "Direktor roli topshirildi",
+    "your_new_role_admin": "Sizning yangi rolingiz — Administrator",
+    "full_control": "Endi ish maydoni ustidan to'liq nazorat sizda"
+  },
+  "morning": {
+    "greeting": "Xayrli tong! ☀️",
+    "plan_today": "Bugungi reja",
+    "overdue": "Muddati o'tgan vazifalar",
+    "events_today": "Bugungi tadbirlar",
+    "in_progress": "Jarayonda",
+    "tasks_this_week": "Shu haftadagi vazifalar",
+    "total_tasks": "Jami vazifalar",
+    "urgent": "Shoshilinch",
+    "overdue_count": "Muddati o'tgan"
+  },
+  "morning_projects": {
+    "active_projects": "Faol loyihalar"
+  },
+  "evening": {
+    "results": "Kun yakunlari 🌙",
+    "completed": "Bajarildi",
+    "in_progress": "Jarayonda",
+    "overdue": "Muddati o'tgan",
+    "by_members": "A'zolar bo'yicha",
+    "completed_verb": "bajardi",
+    "in_progress_verb": "jarayonda",
+    "overdue_verb": "muddati o'tgan",
+    "tomorrow": "Ertaga"
+  },
+  "evening_meetings": {
+    "meetings_today": "Bugungi uchrashuvlar",
+    "not_specified_status": "Holat ko'rsatilmagan"
+  },
+  "priorities": {
+    "urgent": "🔴 Shoshilinch",
+    "high": "🟠 Yuqori",
+    "medium": "🟡 O'rtacha",
+    "low": "🟢 Past"
+  },
+  "quotes_morning": [
+    "Har bir tong — kechagidan yaxshiroq bo'lish imkoniyati.",
+    "Har kungi kichik qadamlar katta natijalarga olib keladi.",
+    "Kelajakni bashorat qilishning eng yaxshi yo'li — uni yaratish.",
+    "Eng qiyinidan boshlang — qolgani oson tuyuladi.",
+    "Intizom — maqsad va natija o'rtasidagi ko'prik.",
+    "Samaradorlik — bandlik emas, natija haqida.",
+    "Buyuk ishlar birinchi qadamdan boshlanadi.",
+    "Ishni rejalashtir va rejaga ko'ra ishla.",
+    "Mukammallikka emas, taraqqiyotga e'tibor bering.",
+    "Bugungi mehnat — ertangi muvaffaqiyat.",
+    "Har bir bajarilgan vazifa — muvaffaqiyat poydevorining g'ishti.",
+    "Bugun maqsadga yaqinlashtiradigan ishni ertaga qoldirmang.",
+    "Tong butun kunga ritm beradi — uni harakatdan boshlang.",
+    "Asosiyga e'tibor — samarali kunning kaliti.",
+    "Jamoaviy ish orzuni haqiqatga aylantiradi."
+  ],
+  "quotes_evening": [
+    "Bugun ajoyib ish qildingiz! Har bir kun — katta natijaga hissa.",
+    "Dam olish — samaradorlikning bir qismi. Kuch to'plang.",
+    "Bugun qilingan ishni ertaga qilish shart emas.",
+    "Bugun maqsadingizga yana bir qadam yaqinlashdingiz.",
+    "Yaxshi kun natijalarni ko'rib chiqish bilan tugaydi.",
+    "Ertaga — yangi imkoniyatlar. Bugun esa — munosib dam olish.",
+    "Taraqqiyot idealdan muhimroq. Barakalla!",
+    "Kichik g'alabalar katta yutuqlarga aylanadi.",
+    "Natijalarini ko'rib chiqadigan jamoa — o'sadigan jamoa.",
+    "Bugun siz o'ylaganingizdan ko'proq ish qildingiz.",
+    "Mahorat yo'li — bu kundalik mashq.",
+    "Har bir tugallangan kun — bu oldinga qadam.",
+    "Ish haqidagi o'ylarni qo'ying — ertaga yangi kuch bilan qaytasiz.",
+    "Muvaffaqiyat — kunma-kun takrorlanadigan kichik sa'y-harakatlar yig'indisi.",
+    "Bugun qilgan ishlaringiz bilan faxrlaning."
+  ],
+  "nav": {
+    "board": "Doska",
+    "calendar": "Taqvim",
+    "analytics": "Tahlil",
+    "team": "Jamoa",
+    "settings": "Sozlamalar",
+    "notifications": "Bildirishnomalar",
+    "trash": "Savat"
+  },
+  "common": {
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "O'chirish",
+    "close": "Yopish",
+    "loading": "Yuklanmoqda...",
+    "no_data": "Ma'lumot yo'q",
+    "search": "Qidirish",
+    "confirm": "Tasdiqlash",
+    "back": "Ortga"
+  },
+  "task": {
+    "create": "Vazifa yaratish",
+    "title": "Nomi",
+    "description": "Tavsif",
+    "status": "Holat",
+    "priority": "Muhimlik",
+    "assignee": "Mas'ul",
+    "deadline": "Muddat",
+    "subtasks": "Kichik vazifalar",
+    "comments": "Izohlar",
+    "done": "Bajarildi",
+    "archive": "Arxivlash",
+    "restore": "Tiklash"
+  },
+  "task_status": {
+    "todo": "Bajarilishi kerak",
+    "in_progress": "Jarayonda",
+    "review": "Tekshiruvda",
+    "done": "Tayyor"
+  },
+  "task_priority": {
+    "urgent": "Shoshilinch",
+    "high": "Yuqori",
+    "medium": "O'rtacha",
+    "low": "Past"
+  },
+  "board": {
+    "todo": "Bajarilishi kerak",
+    "in_progress": "Jarayonda",
+    "review": "Tekshiruvda",
+    "done": "Tayyor",
+    "no_tasks": "Hozircha vazifalar yo'q",
+    "create_first": "Birinchi vazifani yarating"
+  },
+  "calendar": {
+    "month_1": "Yanvar",
+    "month_2": "Fevral",
+    "month_3": "Mart",
+    "month_4": "Aprel",
+    "month_5": "May",
+    "month_6": "Iyun",
+    "month_7": "Iyul",
+    "month_8": "Avgust",
+    "month_9": "Sentabr",
+    "month_10": "Oktabr",
+    "month_11": "Noyabr",
+    "month_12": "Dekabr",
+    "mon": "Du",
+    "tue": "Se",
+    "wed": "Cho",
+    "thu": "Pa",
+    "fri": "Ju",
+    "sat": "Sha",
+    "sun": "Ya",
+    "today": "Bugun",
+    "events": "Tadbirlar",
+    "create_event": "Tadbir yaratish",
+    "no_events": "Tadbirlar yo'q"
+  },
+  "analytics": {
+    "overview": "Umumiy ko'rinish",
+    "by_priority": "Muhimlik bo'yicha",
+    "by_status": "Holat bo'yicha",
+    "by_member": "A'zolar bo'yicha",
+    "completed_tasks": "Bajarilgan vazifalar",
+    "active_tasks": "Faol vazifalar",
+    "overdue_tasks": "Muddati o'tgan vazifalar",
+    "total": "Jami",
+    "completion_rate": "Bajarilish darajasi"
+  },
+  "team": {
+    "members": "A'zolar",
+    "invite": "Taklif qilish",
+    "copy_link": "Havolani nusxalash",
+    "assign": "Tayinlash",
+    "chat": "Suhbat",
+    "schedule": "Ish jadvali",
+    "work_days": "Ish kunlari",
+    "work_start": "Ish boshlanishi",
+    "work_end": "Ish tugashi",
+    "notifications_label": "Bildirishnomalar"
+  },
+  "settings": {
+    "profile": "Profil",
+    "team_management": "Jamoani boshqarish",
+    "schedule": "Ish jadvali",
+    "notifications_settings": "Bildirishnoma sozlamalari",
+    "language": "Til",
+    "theme": "Mavzu",
+    "plan": "Tarif rejasi",
+    "logs": "Harakatlar jurnali",
+    "about": "Ilova haqida"
+  },
+  "settings_roles": {
+    "director": "Direktor",
+    "admin": "Administrator",
+    "leader": "Rahbar",
+    "member": "A'zo"
+  },
+  "settings_role_actions": {
+    "make_admin": "Administrator qilish",
+    "remove_admin": "Administratorlikdan olish",
+    "make_leader": "Rahbar qilish",
+    "make_member": "A'zo qilish",
+    "transfer_director": "Direktor rolini topshirish",
+    "remove_from_team": "Jamoadan chiqarish"
+  },
+  "settings_confirm": {
+    "confirm_admin": "Bu foydalanuvchini administrator qilishga ishonchingiz komilmi?",
+    "confirm_leader": "Bu foydalanuvchini rahbar qilishga ishonchingiz komilmi?",
+    "confirm_remove_admin": "Administrator rolini olib tashlashga ishonchingiz komilmi?",
+    "confirm_remove_member": "Bu a'zoni jamoadan chiqarishga ishonchingiz komilmi?",
+    "confirm_transfer_director": "Direktor rolini topshirishga ishonchingiz komilmi? Bu amalni ortga qaytarib bo'lmaydi.",
+    "wait_seconds": "{seconds} soniya kuting",
+    "irreversible": "Bu amalni ortga qaytarib bo'lmaydi"
+  },
+  "project": {
+    "create": "Loyiha yaratish",
+    "name": "Loyiha nomi",
+    "color": "Rang",
+    "members_count": "A'zolar",
+    "tasks_count": "Vazifalar"
+  },
+  "logs": {
+    "journal": "Jurnal",
+    "entries": "Yozuvlar",
+    "all_time": "Barcha vaqt uchun",
+    "week": "Shu hafta",
+    "month": "Shu oy",
+    "prev_month": "O'tgan oy",
+    "quarter": "Shu chorak",
+    "filter_all": "Barchasi",
+    "filter_create": "Yaratish",
+    "filter_update": "O'zgartirish",
+    "filter_delete": "O'chirish",
+    "filter_archive": "Arxivlash",
+    "filter_roles": "Rollar",
+    "filter_join": "Qo'shilish",
+    "filter_leave": "Chiqish",
+    "filter_projects": "Loyihalar",
+    "filter_schedule": "Ish jadvali"
+  },
+  "logs_actions": {
+    "role_change": "Rol o'zgartirildi",
+    "member_remove": "A'zo chiqarildi",
+    "member_add": "A'zo qo'shildi",
+    "schedule_change": "Ish jadvali o'zgartirildi",
+    "task_create": "Vazifa yaratildi",
+    "task_update": "Vazifa yangilandi",
+    "task_delete": "Vazifa o'chirildi",
+    "task_archive": "Vazifa arxivlandi",
+    "task_restore": "Vazifa tiklandi",
+    "project_create": "Loyiha yaratildi",
+    "project_delete": "Loyiha o'chirildi",
+    "director_transfer": "Direktor roli topshirildi",
+    "workspace_rename": "Ish maydoni qayta nomlandi"
+  },
+  "notifications_page": {
+    "title": "Bildirishnomalar",
+    "no_notifications": "Bildirishnomalar yo'q",
+    "mark_read": "O'qilgan deb belgilash"
+  },
+  "trash": {
+    "title": "Savat",
+    "restore": "Tiklash",
+    "delete_permanent": "Butunlay o'chirish",
+    "empty": "Savat bo'sh",
+    "archived": "Arxivlangan",
+    "deleted": "O'chirilgan"
+  },
+  "create_task": {
+    "title_placeholder": "Vazifa nomini kiriting",
+    "desc_placeholder": "Tavsif qo'shing...",
+    "select_project": "Loyihani tanlang",
+    "select_assignee": "Mas'ulni tayinlang",
+    "select_priority": "Muhimlikni tanlang",
+    "set_deadline": "Muddatni belgilang",
+    "create_button": "Yaratish"
+  },
+  "task_detail": {
+    "save_and_exit": "Saqlash va chiqish",
+    "finish_task": "Vazifani tugatish",
+    "save_and_finish": "Saqlash va tugatish",
+    "unsaved_changes": "Saqlanmagan o'zgarishlar",
+    "save_changes_question": "O'zgarishlarni saqlaysizmi?",
+    "discard": "O'zgarishlarni bekor qilish",
+    "recurrence": "Takrorlanish",
+    "repeat_daily": "Har kuni",
+    "repeat_weekly": "Har hafta",
+    "custom_days": "Kunlarni tanlash"
+  },
+  "profile": {
+    "role": "Rol",
+    "workspace": "Ish maydoni",
+    "plan_free": "Bepul tarif"
+  },
+  "group": {
+    "choose_workspace": "«{group}»ni qaysi kompaniyaga bog'lash?",
+    "confirm_workspace": "«{ws}»da «{group}» jamoasini yaratishmi?",
+    "create_in_workspace": "✅ Ha, «{ws}»da yaratish",
+    "create_new_company": "🏢 Alohida kompaniya yaratish",
+    "ws_button": "🏢 {name}",
+    "create_new_ws_button": "➕ Yangi kompaniya yaratish",
+    "linked_to": "Chat «{name}» loyihasiga bog'landi",
+    "already_connected": "TaskFlow allaqachon ulangan",
+    "bot_connected": "TaskFlow ulandi!",
+    "added_by": "Qo'shgan: {name}",
+    "chat_name": "Chat: {name}",
+    "choose_project": "Chatni qaysi loyihaga bog'lashni tanlang:",
+    "create_project_hint": "Bu chat uchun loyiha yarating:",
+    "create_new_project": "➕ Yangi loyiha «{name}» yaratish",
+    "join_team": "✅ Jamoaga qo'shilish",
+    "all_press_join": "Barcha chat ishtirokchilari, vazifalarni olish uchun tugmani bosing:",
+    "all_press_join_short": "Barcha ishtirokchilar, qo'shilish uchun tugmani bosing:",
+    "joined": "✅ {name} qo'shildi!",
+    "project_created": "Yangi loyiha «{name}» yaratildi",
+    "project_linked": "Chat «{name}» loyihasiga bog'landi",
+    "open_app": "📋 TaskFlow ochish",
+    "open_app_hint": "Vazifalarni ko'rish uchun ilovani oching:",
+    "project_not_found": "Loyiha topilmadi",
+    "no_rights": "Bog'lash huquqi yo'q",
+    "already_linked": "Loyiha allaqachon boshqa chatga bog'langan",
+    "ws_not_found": "Kompaniya topilmadi",
+    "not_linked": "Bu chat loyihaga bog'lanmagan. Bog'lash uchun botni qayta qo'shing.",
+    "added_to_team": "Siz jamoaga qo'shildingiz! Vazifa yaratish uchun 'vazifa: ...' buyrug'ini ishlating.",
+    "task_created": "#{id}-vazifa yaratildi",
+    "assignee": "Mas'ul",
+    "assignee_unreg": "Mas'ul: @{username} (ro'yxatdan o'tmagan)",
+    "priority": "Muhimlik",
+    "deadline": "Muddat",
+    "already_in_team": "Siz allaqachon jamodasiz"
+  }
+}

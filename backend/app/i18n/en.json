@@ -1,0 +1,375 @@
+{
+  "start": {
+    "greeting": "Hi! I'm TaskFlow — your task management bot.",
+    "what_can_do": "I'll help organize your team's work: tasks, deadlines, projects, and analytics.",
+    "open_app": "📋 Open TaskFlow",
+    "add_to_group": "Add me to a group chat to get started",
+    "task_board": "📊 Task Board",
+    "create_task_cmd": "Create Task",
+    "task_list_cmd": "Task List",
+    "joined_workspace": "You've joined the workspace!",
+    "already_member": "You're already a member of this workspace.",
+    "invalid_invite": "The invite link is invalid or expired.",
+    "lang_changed": "🌐 Language changed to <b>{lang}</b>"
+  },
+  "task_assigned": {
+    "title": "📌 New Task",
+    "from_user": "From",
+    "priority": "Priority",
+    "deadline": "Deadline"
+  },
+  "task_completed": {
+    "title": "✅ Task Completed",
+    "completed_by": "Completed by"
+  },
+  "task_changed": {
+    "title": "✏️ Task Updated",
+    "changed_by": "Changed by",
+    "your_task_changed": "Your task has been updated",
+    "project_change": "Task moved to another project"
+  },
+  "deadline": {
+    "title": "⏰ Deadline Approaching",
+    "assignee": "Assignee",
+    "task_done_question": "Is the task done?"
+  },
+  "meeting_reminder": {
+    "in_30min": "🔔 Meeting in 30 minutes",
+    "in_5min": "🔔 Meeting in 5 minutes",
+    "started": "🟢 Meeting started",
+    "participants": "Participants"
+  },
+  "meeting_status": {
+    "finished": "Meeting ended",
+    "was_held": "Was the meeting held?",
+    "held": "Held",
+    "not_held": "Not held"
+  },
+  "director_transfer": {
+    "you_are_director": "You have been appointed as workspace director",
+    "role_transferred": "Director role transferred",
+    "your_new_role_admin": "Your new role is Administrator",
+    "full_control": "You now have full control over the workspace"
+  },
+  "morning": {
+    "greeting": "Good morning! ☀️",
+    "plan_today": "Today's plan",
+    "overdue": "Overdue tasks",
+    "events_today": "Events today",
+    "in_progress": "In progress",
+    "tasks_this_week": "Tasks this week",
+    "total_tasks": "Total tasks",
+    "urgent": "Urgent",
+    "overdue_count": "Overdue"
+  },
+  "morning_projects": {
+    "active_projects": "Active projects"
+  },
+  "evening": {
+    "results": "Daily Summary 🌙",
+    "completed": "Completed",
+    "in_progress": "In progress",
+    "overdue": "Overdue",
+    "by_members": "By members",
+    "completed_verb": "completed",
+    "in_progress_verb": "in progress",
+    "overdue_verb": "overdue",
+    "tomorrow": "Tomorrow"
+  },
+  "evening_meetings": {
+    "meetings_today": "Today's meetings",
+    "not_specified_status": "Status not specified"
+  },
+  "priorities": {
+    "urgent": "🔴 Urgent",
+    "high": "🟠 High",
+    "medium": "🟡 Medium",
+    "low": "🟢 Low"
+  },
+  "quotes_morning": [
+    "Every morning is a chance to be better than yesterday.",
+    "Small steps every day lead to big results.",
+    "The best way to predict the future is to create it.",
+    "Start with the hardest task — everything else will feel easy.",
+    "Discipline is the bridge between goals and accomplishments.",
+    "Productivity isn't about being busy — it's about results.",
+    "Great things start with a single step.",
+    "Plan your work and work your plan.",
+    "Focus on progress, not perfection.",
+    "Today's effort is tomorrow's success.",
+    "Every completed task is a building block of success.",
+    "Don't put off what will bring you closer to your goal today.",
+    "Morning sets the rhythm for the whole day — start with action.",
+    "Focus on what matters — that's the key to a productive day.",
+    "Teamwork makes the dream work."
+  ],
+  "quotes_evening": [
+    "Great work today! Every day is a contribution to a bigger result.",
+    "Rest is part of productivity. Recharge your energy.",
+    "What's done today doesn't need to be done tomorrow.",
+    "You're one step closer to your goal today.",
+    "A good day ends with reviewing what you've accomplished.",
+    "Tomorrow brings new opportunities. Today — well-earned rest.",
+    "Progress matters more than perfection. Well done!",
+    "Small victories add up to great achievements.",
+    "A team that reviews its progress is a team that grows.",
+    "You've accomplished more today than you think.",
+    "The path to mastery is daily practice.",
+    "Every completed day is a step forward.",
+    "Let go of work thoughts — you'll return with fresh energy tomorrow.",
+    "Success is the sum of small efforts repeated day after day.",
+    "Be proud of what you've done today."
+  ],
+  "nav": {
+    "board": "Board",
+    "calendar": "Calendar",
+    "analytics": "Analytics",
+    "team": "Team",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "trash": "Trash"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "close": "Close",
+    "loading": "Loading...",
+    "no_data": "No data",
+    "search": "Search",
+    "confirm": "Confirm",
+    "back": "Back"
+  },
+  "task": {
+    "create": "Create Task",
+    "title": "Title",
+    "description": "Description",
+    "status": "Status",
+    "priority": "Priority",
+    "assignee": "Assignee",
+    "deadline": "Deadline",
+    "subtasks": "Subtasks",
+    "comments": "Comments",
+    "done": "Done",
+    "archive": "Archive",
+    "restore": "Restore"
+  },
+  "task_status": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "review": "In Review",
+    "done": "Done"
+  },
+  "task_priority": {
+    "urgent": "Urgent",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "board": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "review": "In Review",
+    "done": "Done",
+    "no_tasks": "No tasks yet",
+    "create_first": "Create your first task"
+  },
+  "calendar": {
+    "month_1": "January",
+    "month_2": "February",
+    "month_3": "March",
+    "month_4": "April",
+    "month_5": "May",
+    "month_6": "June",
+    "month_7": "July",
+    "month_8": "August",
+    "month_9": "September",
+    "month_10": "October",
+    "month_11": "November",
+    "month_12": "December",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun",
+    "today": "Today",
+    "events": "Events",
+    "create_event": "Create Event",
+    "no_events": "No events"
+  },
+  "analytics": {
+    "overview": "Overview",
+    "by_priority": "By Priority",
+    "by_status": "By Status",
+    "by_member": "By Member",
+    "completed_tasks": "Completed Tasks",
+    "active_tasks": "Active Tasks",
+    "overdue_tasks": "Overdue Tasks",
+    "total": "Total",
+    "completion_rate": "Completion Rate"
+  },
+  "team": {
+    "members": "Members",
+    "invite": "Invite",
+    "copy_link": "Copy Link",
+    "assign": "Assign",
+    "chat": "Chat",
+    "schedule": "Schedule",
+    "work_days": "Work Days",
+    "work_start": "Work Start",
+    "work_end": "Work End",
+    "notifications_label": "Notifications"
+  },
+  "settings": {
+    "profile": "Profile",
+    "team_management": "Team Management",
+    "schedule": "Schedule",
+    "notifications_settings": "Notification Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "plan": "Plan",
+    "logs": "Activity Log",
+    "about": "About"
+  },
+  "settings_roles": {
+    "director": "Director",
+    "admin": "Administrator",
+    "leader": "Team Lead",
+    "member": "Member"
+  },
+  "settings_role_actions": {
+    "make_admin": "Make Administrator",
+    "remove_admin": "Remove Administrator",
+    "make_leader": "Make Team Lead",
+    "make_member": "Make Member",
+    "transfer_director": "Transfer Director Role",
+    "remove_from_team": "Remove from Team"
+  },
+  "settings_confirm": {
+    "confirm_admin": "Are you sure you want to make this user an administrator?",
+    "confirm_leader": "Are you sure you want to make this user a team lead?",
+    "confirm_remove_admin": "Are you sure you want to remove the administrator role?",
+    "confirm_remove_member": "Are you sure you want to remove this member from the team?",
+    "confirm_transfer_director": "Are you sure you want to transfer the director role? This action is irreversible.",
+    "wait_seconds": "Wait {seconds} sec.",
+    "irreversible": "This action cannot be undone"
+  },
+  "project": {
+    "create": "Create Project",
+    "name": "Project Name",
+    "color": "Color",
+    "members_count": "Members",
+    "tasks_count": "Tasks"
+  },
+  "logs": {
+    "journal": "Journal",
+    "entries": "Entries",
+    "all_time": "All Time",
+    "week": "This Week",
+    "month": "This Month",
+    "prev_month": "Last Month",
+    "quarter": "This Quarter",
+    "filter_all": "All",
+    "filter_create": "Created",
+    "filter_update": "Updated",
+    "filter_delete": "Deleted",
+    "filter_archive": "Archived",
+    "filter_roles": "Roles",
+    "filter_join": "Joined",
+    "filter_leave": "Left",
+    "filter_projects": "Projects",
+    "filter_schedule": "Schedule"
+  },
+  "logs_actions": {
+    "role_change": "Role changed",
+    "member_remove": "Member removed",
+    "member_add": "Member added",
+    "schedule_change": "Schedule changed",
+    "task_create": "Task created",
+    "task_update": "Task updated",
+    "task_delete": "Task deleted",
+    "task_archive": "Task archived",
+    "task_restore": "Task restored",
+    "project_create": "Project created",
+    "project_delete": "Project deleted",
+    "director_transfer": "Director role transferred",
+    "workspace_rename": "Workspace renamed"
+  },
+  "notifications_page": {
+    "title": "Notifications",
+    "no_notifications": "No notifications",
+    "mark_read": "Mark as read"
+  },
+  "trash": {
+    "title": "Trash",
+    "restore": "Restore",
+    "delete_permanent": "Delete permanently",
+    "empty": "Trash is empty",
+    "archived": "Archived",
+    "deleted": "Deleted"
+  },
+  "create_task": {
+    "title_placeholder": "Enter task title",
+    "desc_placeholder": "Add a description...",
+    "select_project": "Select project",
+    "select_assignee": "Assign to",
+    "select_priority": "Select priority",
+    "set_deadline": "Set deadline",
+    "create_button": "Create"
+  },
+  "task_detail": {
+    "save_and_exit": "Save and Exit",
+    "finish_task": "Complete Task",
+    "save_and_finish": "Save and Complete",
+    "unsaved_changes": "Unsaved Changes",
+    "save_changes_question": "Save changes?",
+    "discard": "Discard Changes",
+    "recurrence": "Recurrence",
+    "repeat_daily": "Daily",
+    "repeat_weekly": "Weekly",
+    "custom_days": "Custom Days"
+  },
+  "profile": {
+    "role": "Role",
+    "workspace": "Workspace",
+    "plan_free": "Free Plan"
+  },
+  "group": {
+    "choose_workspace": "Which company to link «{group}» to?",
+    "confirm_workspace": "Create team «{group}» in «{ws}»?",
+    "create_in_workspace": "✅ Yes, create in «{ws}»",
+    "create_new_company": "🏢 Create separate company",
+    "ws_button": "🏢 {name}",
+    "create_new_ws_button": "➕ Create new company",
+    "linked_to": "Chat linked to project «{name}»",
+    "already_connected": "TaskFlow is already connected",
+    "bot_connected": "TaskFlow connected!",
+    "added_by": "Added by: {name}",
+    "chat_name": "Chat: {name}",
+    "choose_project": "Choose which project to link this chat to:",
+    "create_project_hint": "Create a project for this chat:",
+    "create_new_project": "➕ Create new project «{name}»",
+    "join_team": "✅ Join the team",
+    "all_press_join": "All chat members, press the button to receive tasks:",
+    "all_press_join_short": "All members, press the button to join:",
+    "joined": "✅ {name} joined!",
+    "project_created": "New project «{name}» created",
+    "project_linked": "Chat linked to project «{name}»",
+    "open_app": "📋 Open TaskFlow",
+    "open_app_hint": "Open the app to see tasks:",
+    "project_not_found": "Project not found",
+    "no_rights": "No permission to link",
+    "already_linked": "Project is already linked to another chat",
+    "ws_not_found": "Company not found",
+    "not_linked": "This chat is not linked to a project. Re-add the bot to link.",
+    "added_to_team": "You have been added to the team! Use the command task: ... to create tasks.",
+    "task_created": "Task #{id} created",
+    "assignee": "Assignee",
+    "assignee_unreg": "Assignee: @{username} (not registered)",
+    "priority": "Priority",
+    "deadline": "Deadline",
+    "already_in_team": "You are already in the team"
+  }
+}
